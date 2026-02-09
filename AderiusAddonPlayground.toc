@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: Aderius' Addon Playground
+## Notes: Playground for experiments
+## Author: Aderius
+## Version: 1.0
+## DefaultState: Enabled
+## SavedVariables: AAP_DB
+
+AderiusAddonPlayground.lua
